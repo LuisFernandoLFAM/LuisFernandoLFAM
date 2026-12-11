@@ -17,30 +17,21 @@ Nos meus projetos de dados, uso machine learning e IA para resolver problemas re
 
 ## Ferramentas e tecnologias
 
-**Ciência de dados, machine learning e IA**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+### Ciência de dados, machine learning e IA
 
-Machine learning não supervisionado (detecção de anomalias) · Estatística aplicada (testes t e Mann-Whitney U) · Engenharia de features · IA generativa
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Engenharia de dados e business intelligence**
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-003B57?style=for-the-badge)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=googledatastudio&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+Machine learning não supervisionado (detecção de anomalias), estatística aplicada (testes t e Mann-Whitney U), engenharia de features e IA generativa.
 
-**DevOps, processos e base industrial**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP_MM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+### Engenharia de dados e business intelligence
 
-Scrum · Lean, PDCA, Kaizen, 5W2H e SIPOC · BPMN · Gestão de obsolescência (DMSMS, SD-22, S3000L) · Gestão de contratos e Strategic Sourcing
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-003B57?style=for-the-badge) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=googledatastudio&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### DevOps, processos e base industrial
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![SAP](https://img.shields.io/badge/SAP_MM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+
+Scrum, Lean, PDCA, Kaizen, 5W2H e SIPOC, BPMN, gestão de obsolescência (DMSMS, SD-22, S3000L), gestão de contratos e Strategic Sourcing.
 
 ## Projetos em destaque
 
@@ -70,9 +61,7 @@ Scrum · Lean, PDCA, Kaizen, 5W2H e SIPOC · BPMN · Gestão de obsolescência (
 
 ## Estatísticas do GitHub
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=LuisFernandoLFAM&show_icons=true&theme=default&hide_border=true)
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=LuisFernandoLFAM&layout=compact&theme=default&hide_border=true)
+![Sequência de contribuições](https://streak-stats.demolab.com/?user=LuisFernandoLFAM&theme=dark&hide_border=true)
 
 ## Vamos conversar
 
